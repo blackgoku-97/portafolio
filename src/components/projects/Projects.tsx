@@ -94,7 +94,7 @@ export const Projects = () => {
 
   return (
     <section className="pt-24 p-10 text-white max-w-6xl mx-auto">
-      <PageTitle subtitle="Proyectos personales y académicos para revisar código, tecnologías utilizadas y demos disponibles.">
+      <PageTitle subtitle="Código, demos y decisiones de desarrollo. Revisa lo que construí en proyectos personales y académicos.">
         Proyectos
       </PageTitle>
 

@@ -15,19 +15,18 @@ export const Navbar = () => {
   const [open, setOpen] = useState(false)
 
   return (
-    <nav className="flex justify-between items-center px-8 py-4 fixed w-full top-0 z-50
-                    backdrop-blur-md border-b border-white/10">
+    <nav className="fixed top-0 z-50 flex w-full items-center justify-between border-b border-cyan-100/10 bg-slate-950/70 px-4 py-4 backdrop-blur-xl sm:px-8">
       <Link
         href="/"
         aria-label="Ir al inicio"
-        className="text-xl font-bold tracking-wide hover:text-pink-300 transition"
+        className="text-xl font-bold tracking-wide transition hover:text-cyan-200"
       >
         Ricardo Pérez
       </Link>
 
       {/* Botón hamburguesa en móvil */}
       <button
-        className="md:hidden text-pink-300 text-2xl"
+        className="text-2xl text-cyan-200 md:hidden"
         onClick={() => setOpen(!open)}
         aria-label={open ? "Cerrar menú" : "Abrir menú"}
         aria-expanded={open}
@@ -37,11 +36,11 @@ export const Navbar = () => {
       </button>
 
       {/* Menú en desktop */}
-      <ul className="hidden md:flex gap-6 text-sm font-medium">
+      <ul className="hidden gap-6 text-sm font-medium md:flex">
         {NAV_LINKS.map(({ href, label, icon: Icon }) => (
           <li key={href}>
-            <Link href={href} className="flex items-center gap-2 hover:text-pink-300 transition">
-              <Icon /> {label}
+            <Link href={href} className="flex items-center gap-2 transition hover:text-cyan-200">
+              <Icon aria-hidden="true" /> {label}
             </Link>
           </li>
         ))}
@@ -51,16 +50,16 @@ export const Navbar = () => {
       {open && (
         <ul
           id="mobile-navigation"
-          className="absolute top-16 left-0 w-full bg-black/90 flex flex-col items-center gap-6 py-6 text-sm font-medium md:hidden"
+          className="absolute left-0 top-full flex w-full flex-col items-center gap-6 border-b border-cyan-100/10 bg-slate-950/95 py-6 text-sm font-medium shadow-xl shadow-black/30 backdrop-blur-xl md:hidden"
         >
           {NAV_LINKS.map(({ href, label, icon: Icon }) => (
             <li key={href}>
               <Link
                 href={href}
                 onClick={() => setOpen(false)}
-                className="flex items-center gap-2 hover:text-pink-300 transition"
+                className="flex items-center gap-2 transition hover:text-cyan-200"
               >
-                <Icon /> {label}
+                <Icon aria-hidden="true" /> {label}
               </Link>
             </li>
           ))}

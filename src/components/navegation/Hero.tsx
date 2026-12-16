@@ -1,12 +1,11 @@
 import Image from "next/image"
 import Link from "next/link"
-import { FaCheckCircle, FaCode, FaUsers } from "react-icons/fa"
 
 export const Hero = () => {
   return (
     <section
       id="home"
-      className="flex flex-col items-center justify-center min-h-screen text-center px-4 py-28"
+      className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-6xl flex-col items-center justify-center px-4 pt-20 pb-12 text-center sm:py-16 md:flex-row md:gap-12 md:px-8 md:text-left"
     >
       <Image
         src="/perfil.jpg"
@@ -14,67 +13,42 @@ export const Hero = () => {
         loading="eager"
         width={160}
         height={160}
-        className="rounded-full border-4 border-indigo-500 shadow-lg w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48"
+        className="h-28 w-28 rounded-full border-4 border-indigo-500 shadow-lg sm:h-36 sm:w-36 md:h-48 md:w-48"
       />
 
-      <p className="mt-6 rounded-full border border-cyan-400/40 bg-cyan-950/40 px-4 py-2 text-sm font-medium text-cyan-200">
-        Disponibilidad inmediata · Busco mi primera oportunidad formal
-      </p>
+      <div className="mt-8 w-full max-w-2xl md:mt-0 md:flex-1">
+        <p className="mx-auto inline-flex items-center gap-2 rounded-full border border-emerald-300/30 bg-emerald-950/50 px-4 py-2 text-xs font-semibold text-emerald-100 sm:text-sm md:mx-0">
+          <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_12px_rgb(52_211_153/70%)]" aria-hidden="true" />
+          Disponible ahora · Primera oportunidad junior
+        </p>
 
-      <h1 className="animate-fade-down mt-5 text-3xl sm:text-4xl md:text-5xl font-extrabold text-cyan-400 tracking-wide font-sans">
-        Ingeniero Informático
-        <span className="block mt-2 text-2xl sm:text-3xl md:text-4xl text-white">
-          Desarrollador Web Junior
-        </span>
-      </h1>
+        <h1 className="animate-fade-down mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          Desarrollador Web <span className="text-cyan-300">Junior</span>
+        </h1>
+        <p className="mt-2 text-base font-medium text-cyan-100 sm:text-lg">
+          Ingeniero Informático <span className="text-cyan-300/70">·</span> React, TypeScript, Java y Spring Boot
+        </p>
 
-      <p className="mt-5 text-lg max-w-2xl text-gray-200">
-        Busco mi primera oportunidad laboral formal como desarrollador web junior. También
-        puedo conversar sobre proyectos web pequeños y bien definidos.
-      </p>
-      <p className="mt-3 max-w-2xl text-gray-300">
-        Mis proyectos personales incluyen interfaces con React y TypeScript y APIs con Java
-        y Spring. También realicé prácticas profesionales de desarrollo web.
-      </p>
+        <p className="mt-4 text-base leading-relaxed text-slate-200 sm:mt-5 sm:text-lg">
+          Busco mi primera oportunidad laboral formal para aportar y crecer en un equipo.
+          También estoy disponible para proyectos web pequeños.
+        </p>
 
-      <div className="mt-7 flex flex-wrap justify-center gap-4">
-        <a
-          href="/curriculum/pdf"
-          download="Curriculum-Ricardo-Perez.pdf"
-          className="btn-primary rounded-md px-5 py-3 font-semibold"
-        >
-          Descargar CV
-        </a>
-        <Link href="/proyectos" className="btn-secondary rounded-md px-5 py-3 font-semibold">
-          Ver proyectos
-        </Link>
-        <Link href="/contacto" className="rounded-md border border-white/30 px-5 py-3 font-semibold text-white hover:bg-white/10">
-          Contactarme
-        </Link>
-      </div>
-
-      <div className="animate-fade-up mt-12 grid w-full max-w-4xl gap-4 text-left sm:grid-cols-3">
-        <article className="card-surface p-5">
-          <FaCheckCircle className="mb-3 text-2xl text-cyan-300" aria-hidden="true" />
-          <h2 className="font-semibold text-white">Prácticas profesionales</h2>
-          <p className="mt-2 text-sm leading-relaxed text-gray-300">
-            Betech (2022) y Himce (2019), con desarrollo web en PHP y Laravel.
-          </p>
-        </article>
-        <article className="card-surface p-5">
-          <FaCode className="mb-3 text-2xl text-cyan-300" aria-hidden="true" />
-          <h2 className="font-semibold text-white">Proyectos personales</h2>
-          <p className="mt-2 text-sm leading-relaxed text-gray-300">
-            Aplicaciones web y APIs con código disponible y demos en los proyectos publicados.
-          </p>
-        </article>
-        <article className="card-surface p-5">
-          <FaUsers className="mb-3 text-2xl text-cyan-300" aria-hidden="true" />
-          <h2 className="font-semibold text-white">Aprendizaje continuo</h2>
-          <p className="mt-2 text-sm leading-relaxed text-gray-300">
-            Formación en Java, Spring Boot, React y TypeScript, aplicada en proyectos.
-          </p>
-        </article>
+        <div className="mt-6 flex w-full flex-col justify-center gap-3 sm:mt-7 sm:flex-row sm:flex-wrap sm:gap-4 md:justify-start">
+          <a
+            href="/curriculum/pdf"
+            download="Curriculum-Ricardo-Perez.pdf"
+            className="btn-primary rounded-md px-5 py-3 text-center font-semibold"
+          >
+            Descargar mi CV
+          </a>
+          <Link href="/proyectos" className="btn-secondary rounded-md px-5 py-3 text-center font-semibold">
+            Explorar proyectos
+          </Link>
+          <Link href="/contacto" className="rounded-md border border-cyan-100/25 px-5 py-3 text-center font-semibold text-white transition hover:border-cyan-200/60 hover:bg-cyan-200/10">
+            Conversemos
+          </Link>
+        </div>
       </div>
     </section>
   )

@@ -43,7 +43,7 @@ export const ProjectCard = ({ project }: { project: ProjectCardData }) => {
         </h3>
 
         <div className="bg-slate-800/60 p-3 rounded-md mb-3">
-          <p className="text-sm text-gray-200 leading-relaxed">
+          <p className="text-sm leading-relaxed text-slate-200">
             {project.desc}
           </p>
         </div>
@@ -53,27 +53,27 @@ export const ProjectCard = ({ project }: { project: ProjectCardData }) => {
           {project.stack.map((tech) => (
             <span
               key={tech}
-              className="text-xs bg-cyan-700 text-white px-2 py-1 rounded-md"
+              className="rounded-md border border-cyan-300/20 bg-cyan-950 px-2 py-1 text-xs text-cyan-100"
             >
               {tech}
             </span>
           ))}
         </div>
 
-        <p className="text-xs font-medium text-cyan-200 mb-2">
+        <p className="mb-2 text-xs font-medium text-cyan-200">
           Proyecto {project.origin.toLowerCase()} · {project.date}
         </p>
-        <p className="text-xs text-gray-400 mb-4">
-          <span className="font-semibold text-gray-300">Enfoque:</span> {project.focus}
+        <p className="mb-4 text-xs leading-relaxed text-slate-300">
+          <span className="font-semibold text-white">Aporte:</span> {project.focus}
         </p>
 
         {/* Links */}
-        <div className="mt-auto flex gap-3">
+        <div className="mt-auto flex flex-wrap gap-3">
           <a
             href={project.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm btn-primary px-3 py-1 rounded-md transition"
+            className="btn-primary flex items-center gap-2 rounded-md px-3 py-2 text-sm font-semibold transition"
           >
             <FaGithub aria-hidden="true" /> Código
           </a>
@@ -82,7 +82,7 @@ export const ProjectCard = ({ project }: { project: ProjectCardData }) => {
               href={project.demo}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-sm bg-green-700 hover:bg-green-800 text-white px-3 py-1 rounded-md transition"
+              className="flex items-center gap-2 rounded-md bg-emerald-700 px-3 py-2 text-sm font-semibold text-white transition hover:bg-emerald-600"
             >
               <FaExternalLinkAlt aria-hidden="true" /> Demo en vivo
             </a>

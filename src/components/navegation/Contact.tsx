@@ -52,10 +52,10 @@ export const Contact = () => {
       <PageTitle
         subtitle={
           <>
-            Estoy disponible para incorporarme de inmediato a un puesto junior y también
-            converso sobre proyectos web pequeños y bien definidos.<br />
-            <span className="text-cyan-400 font-semibold">
-              Escríbeme por correo o LinkedIn para conversar.
+            ¿Buscas incorporar a alguien junior o necesitas una web pequeña? Estoy disponible
+            para conversar.<br />
+            <span className="font-semibold text-cyan-200">
+              Escríbeme por el canal que te resulte más cómodo.
             </span>
           </>
         }

@@ -53,9 +53,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
         {/* Fondo global moderno */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-linear-to-br from-indigo-700 via-purple-700 to-pink-600 animate-gradient-x"></div>
+          <div className="absolute inset-0 bg-linear-to-br from-slate-950 via-blue-950 to-slate-950 animate-gradient-x"></div>
+          <div className="portfolio-glow absolute inset-0"></div>
         </div>
-        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="absolute inset-0 bg-slate-950/20"></div>
 
         {/* Layout global */}
         <div className="relative z-10 flex flex-col min-h-screen">
